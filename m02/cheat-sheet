@@ -1,0 +1,4 @@
+module = A module is basically like the container of the logic in a chip
+ports = ports are the input and output pins that send in the signals through the module
+wire vs reg = A wire is used for assignment statements whereas reg is used in always statements
+assign vs always = assign is used for continuous logic vs always which is used for both continuous logic and sequential so clock based.
